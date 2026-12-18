@@ -156,30 +156,3 @@
     linear-gradient(transparent 40%, rgba(0, 0, 0, 0.85)),
     url("./assets/path3.jpg");
 }
-
-@media (max-width: 768px) {
-  .paths-container {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-content h1 {
-    font-size: 15vw;
-    letter-spacing: -1px;
-  }
-
-  .paths-intro h2 {
-    font-size: 32px;
-  }
-
-  .paths {
-    padding: 60px 5%;
-  }
-
-  .nav-button {
-    padding: 10px 15px;
-  }
-
-  .contacts h2 {
-    font-size: 28px;
-  }
-}

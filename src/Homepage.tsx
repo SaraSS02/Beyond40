@@ -1,34 +1,10 @@
-import { useState } from "react";
-
 function Homepage() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
-    <section id="home"className="homepage">
+    <section className="homepage">
       <nav className="top-nav">
-        <div className="menu-container">
-         <button
-            className="nav-button"
-            onClick={() => setIsMenuOpen(open => !open)}
-          >
-            {isMenuOpen ? "CHIUDI" : "MENU"}
-          </button>
-
-          {isMenuOpen && (
-            <div className="menu-panel">
-              <a href="#home" onClick={() => setIsMenuOpen(false)}>
-                HOMEPAGE
-              </a>
-
-              <a href="#percorsi" onClick={() => setIsMenuOpen(false)}>
-                PERCORSI
-              </a>
-
-              <a href="#contatti" onClick={() => setIsMenuOpen(false)}>
-                CONTATTI
-              </a>
-            </div>
-          )}
-        </div>
+        <a href="#percorsi" className="nav-button">
+          MENU
+        </a>
 
         <a href="#contatti" className="nav-button">
           CONTATTI
