@@ -21,24 +21,26 @@ function App() {
         </div>
       </section>
 
-      <section id="percorsi">
+      <section id="percorsi" className="paths">
+        <div className="path-intro">
         <p> IL DOCUMENTARIO</p>
         <h2>TRE STORIE.
-          <span>UN'UNICA DESTINAZIONE</span>
+          <span> UN'UNICA DESTINAZIONE</span>
         </h2>      
 
-        <p>Scegli da dover iniziare </p>  
-
-        <article>
+        <p>Scegli da dove iniziare </p>  
+        </div> 
+        <div className="path-container">
+          <article className="path-card path-one">
           <h3>THE PLAYERS</h3>
         </article>
-        <article>
+        <article className="path-card path-two">
           <h3>THE PEOPLE BEHIND</h3>
         </article>
-        <article>
+        <article className="path-card path-three">
           <h3>THE ATMOSPHERE</h3>
         </article>
-
+        </div>
       </section>
       
       <section id="contatti" className="contacts">
