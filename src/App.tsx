@@ -4,13 +4,21 @@ import './App.css'
 function App() {
   return (
     <main>
-      <section>
-        <nav>
-          <a href="#percorsi">Menù</a>
-          <a href="#contatti">Contatti</a>
+      <section className="homepage">
+        <nav className="top-nav">
+          <a href="#percorsi" className="nav-button">
+            MENU
+          </a>
+          <a href="#contatti" className="nav-button">
+            CONTATTI
+          </a>
         </nav>
-        <h1>BEYOND 40</h1>
-        <a href="#percorsi">Scopri</a>
+        <div className="hero-content">
+          <h1>BEYOND 40</h1>
+          <a href="#percorsi" className="discover-button">
+            SCOPRI
+          </a>
+        </div>
       </section>
 
       <section id="percorsi">
