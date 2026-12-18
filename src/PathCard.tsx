@@ -1,13 +1,14 @@
 type PathCardProps = {
   title: string;
   imageClass: string;
+  onSelect: () => void;
 };
 
-function PathCard({ title, imageClass }: PathCardProps) {
+function PathCard({ title, imageClass, onSelect }: PathCardProps) {
   return (
-    <article className={`path-card ${imageClass}`}>
-      <h3>{title}</h3>
-    </article>
+    <button className={`path-card ${imageClass}`} onClick={onSelect}>
+      <span>{title}</span>
+    </button>
   );
 }
 

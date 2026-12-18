@@ -156,3 +156,107 @@
     linear-gradient(transparent 40%, rgba(0, 0, 0, 0.85)),
     url("./assets/path3.jpg");
 }
+
+@media (max-width: 768px) {
+  .paths-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content h1 {
+    font-size: 15vw;
+    letter-spacing: -1px;
+  }
+
+  .paths-intro h2 {
+    font-size: 32px;
+  }
+
+  .paths {
+    padding: 60px 5%;
+  }
+
+  .nav-button {
+    padding: 10px 15px;
+  }
+
+  .contacts h2 {
+    font-size: 28px;
+  }
+}
+
+.top-nav {
+  align-items: flex-start;
+}
+
+button.nav-button {
+  background-color: transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button.nav-button:hover {
+  background-color: white;
+  color: black;
+}
+
+.menu-container {
+  position: relative;
+}
+
+.menu-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #101010;
+  border: 1px solid white;
+  padding: 20px;
+  z-index: 1;
+  text-align: left;
+}
+
+.menu-panel a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.menu-panel a:hover {
+  color: #aaa;
+}
+
+
+button.path-card {
+  width: 100%;
+  color: white;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+}
+
+.path-detail {
+  position: relative;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #090909;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+  text-align: center;
+}
+
+.path-detail h1 {
+  font-size: 6vw;
+  font-weight: 900;
+  margin: 0;
+}
