@@ -41,10 +41,10 @@ function App() {
 
       </section>
       
-      <section id="contatti">
+      <section id="contatti" className="contacts">
         <h2>CONTATTI</h2>
         <p>Per informazioni e richieste di collaborazione</p>
-        <a href="mailto:info@beyond40.it">info@beyond40.it</a>
+        <a href="mailto:saragarau02@gmail.com">saragarau02@gmail.com</a>
       </section>
     </main>
   )
