@@ -1,0 +1,37 @@
+{
+  "subtitle": "DENTRO IL MOMENTO — Dal parquet, dentro corpo e testa di chi gioca.",
+  "items": [
+    {
+      "id": 1,
+      "title": "1. Preparazione",
+      "text": "[testo]",
+      "curiosity": "[Curiosità nascosta]",
+      "image": "",
+      "imageNote": "dettaglio",
+      "video": "",
+      "videoNote": "loop: riscaldamento o palleggio"
+    },
+    {
+      "id": 2,
+      "title": "2. Fatica e gestione",
+      "text": "[Testo]",
+      "curiosity": "[Curiosità]",
+      "image": "",
+      "imageNote": "Dettaglio",
+      "video": "",
+      "videoNote": "Clip"
+    },
+    {
+      "id": 3,
+      "title": "3. Scelta sotto pressione",
+      "text": "[testo ultimi secondi decisivi.]",
+      "curiosity": "[Curiosità]",
+      "image": "",
+      "imageNote": "Dettaglio",
+      "video": "",
+      "videoNote": "Clip breve"
+    }
+  ],
+  "trailerHint": "Cosa notare nel trailer finale: la tecnica, i movimenti senza palla, le reazioni immediate e il peso di ogni scelta sul campo.",
+  "finalTrailer": ""
+}

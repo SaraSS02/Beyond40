@@ -1,0 +1,44 @@
+{
+  "subtitle": "DOSSIER DIETRO LE QUINTE — La macchina che regge la partita fuori dai riflettori.",
+  "areas": ["Tutte", "Panchina", "Arbitraggio e tavolo", "Produzione e staff"],
+  "items": [
+    {
+      "id": 1,
+      "area": "Panchina",
+      "title": "Allenatore e staff tecnico",
+      "text": "[spiegazione lavoro in panchina e nei timeout.]",
+      "caption": "Didascalia: lavagna tattica e schemi",
+      "curiosity": "[Lo sapevi che...]",
+      "image": "",
+      "imageNote": "Foto della lavagna tattica o degli strumenti in panchina",
+      "video": "",
+      "videoNote": "Clip breve dietro le quinte: chiamata di uno schema"
+    },
+    {
+      "id": 2,
+      "area": "Arbitraggio e tavolo",
+      "title": "Arbitri e tavolo degli ufficiali",
+      "text": "[descrizione:  fischi, cronometro e referto.]",
+      "caption": "Didascalia: cronometro e tavolo ufficiali",
+      "curiosity": "[Lo sapevi che...: ]",
+      "image": "",
+      "imageNote": "Foto del cronometro o del tavolo degli ufficiali",
+      "video": "",
+      "videoNote": "Clip breve: segnali arbitrali o controllo al tavolo"
+    },
+    {
+      "id": 3,
+      "area": "Produzione e staff",
+      "title": "Preparazione, statistiche e tunnel",
+      "text": "[Testo: ruolo di preparatore atletico, statistici e organizzazione.]",
+      "caption": "Didascalia: tunnel e postazione statistiche",
+      "curiosity": "[Lo sapevi che...]",
+      "image": "",
+      "imageNote": "Foto del tunnel o della postazione statistiche",
+      "video": "",
+      "videoNote": "Clip breve: lavoro dietro le quinte"
+    }
+  ],
+  "trailerHint": "Cosa notare nel trailer finale: i segnali dell'allenatore, la gestione dei timeout, il posizionamento arbitrale e il coordinamento attorno al campo.",
+  "finalTrailer": ""
+}

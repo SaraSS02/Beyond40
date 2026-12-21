@@ -247,10 +247,23 @@ button.path-card {
 }
 
 .path-detail {
-  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
   min-height: 100vh;
+  background-color: #090909;
+  color: white;
+  text-align: center;
+}
+
+.path-hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px 7%;
 
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 
@@ -259,17 +272,279 @@ button.path-card {
   background-position: center;
   background-repeat: no-repeat;
 
-  color: white;
-  text-align: center;
+  border-bottom: 1px solid #222;
 }
 
 .path-detail h1 {
   font-size: 6vw;
   font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: 2px;
   margin: 0;
+}
+
+.scroll-hint {
+  position: absolute;
+  bottom: 32px;
+  margin: 0;
+  color: #F6E49B;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-shadow: 0px 2px 8px rgba(0, 0, 0, 0.9);
 }
 
 .path-card span,
 .path-detail h1 {
   text-shadow: 0px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.path-detail-content {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 80px 24px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.story-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.story-subtitle {
+  max-width: 720px;
+  color: #F6E49B;
+  font-size: 17px;
+  letter-spacing: 1px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.players-grid,
+.behind-grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.atmosphere-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.story-card {
+  width: 100%;
+  max-width: 280px;
+  min-height: 125px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 25px 20px;
+  background-color: #101010;
+  border: 1px solid white;
+  color: white;
+  font-family: inherit;
+  font-size: 18px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.story-card:hover,
+.story-card.active {
+  background-color: white;
+  color: black;
+}
+
+.card-label {
+  color: #F6E49B;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.card-caption {
+  font-size: 13px;
+  color: #aaa;
+  font-weight: normal;
+}
+
+.story-card:hover .card-label,
+.story-card.active .card-label,
+.story-card:hover .card-caption,
+.story-card.active .card-caption {
+  color: black;
+}
+
+.behind-card {
+  border-color: #F6E49B;
+}
+
+.atmosphere-card {
+  max-width: 880px;
+  min-height: auto;
+  padding: 36px 25px;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-button {
+  padding: 10px 20px;
+  background-color: #101010;
+  border: 1px solid #F6E49B;
+  color: white;
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+  background-color: #F6E49B;
+  color: black;
+}
+
+.story-box {
+  width: 100%;
+  max-width: 880px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: #101010;
+  border: 1px solid #333;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.story-box h2 {
+  margin: 0;
+  color: #F6E49B;
+  letter-spacing: 2px;
+}
+
+.story-box p {
+  margin: 0;
+  max-width: 720px;
+}
+
+.players-box {
+  border-top: 3px solid white;
+}
+
+.diary-text {
+  font-size: 19px;
+}
+
+.behind-box {
+  border-top: 3px solid #F6E49B;
+}
+
+.atmosphere-box {
+  padding: 44px 32px;
+}
+
+.atmosphere-words {
+  font-size: 24px;
+}
+
+.media-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  width: 100%;
+}
+
+.media-placeholder {
+  width: 100%;
+  min-height: 190px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #171717;
+  border: 1px dashed #F6E49B;
+  color: #F6E49B;
+  font-size: 13px;
+  text-align: center;
+}
+
+.media-placeholder.wide {
+  min-height: 260px;
+}
+
+.story-box img,
+.story-box video {
+  width: 100%;
+  display: block;
+}
+
+.curiosity-box {
+  width: 100%;
+  max-width: 720px;
+  padding: 18px 22px;
+  background-color: #090909;
+  border: 1px solid #F6E49B;
+  color: white;
+  text-align: center;
+}
+
+.trailer-box {
+  border-color: white;
+}
+
+.trailer-hint {
+  color: #F6E49B;
+}
+
+@media (max-width: 768px) {
+  .path-detail h1 {
+    font-size: 38px;
+  }
+
+  .path-detail-content {
+    padding: 60px 18px 80px;
+  }
+
+  .story-card {
+    max-width: 100%;
+  }
+
+  .story-box {
+    padding: 24px 18px;
+  }
+
+  .media-row {
+    grid-template-columns: 1fr;
+  }
+
+  .atmosphere-card {
+    font-size: 18px;
+  }
+
+  .atmosphere-words {
+    font-size: 19px;
+  }
 }

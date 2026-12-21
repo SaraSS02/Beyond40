@@ -1,0 +1,37 @@
+{
+  "subtitle": "PERCORSO EMOTIVO PER CONTRASTI — Il palazzetto come organismo vivo.",
+  "items": [
+    {
+      "id": 1,
+      "title": "Palazzetto vuoto",
+      "words": "[Poche parole forti: l'attesa prima che entrino le squadre.]",
+      "curiosity": "[Curiosità sui riti pre-partita o sulla preparazione del palazzetto.]",
+      "image": "",
+      "imageNote": "Foto panoramica ad alto contrasto del campo vuoto",
+      "video": "",
+      "videoNote": "Clip ambientale: rimbalzo della palla nel silenzio"
+    },
+    {
+      "id": 2,
+      "title": "Il silenzio",
+      "words": "[Poche parole forti: l'istante sospeso prima di un tiro decisivo.]",
+      "curiosity": "[Curiosità sui riti del pubblico nei momenti di tensione.]",
+      "image": "",
+      "imageNote": "Foto panoramica ad alto contrasto degli spalti concentrati",
+      "video": "",
+      "videoNote": "Clip ambientale: pausa e tensione prima del tiro"
+    },
+    {
+      "id": 3,
+      "title": "L'esplosione",
+      "words": "[Poche parole forti: cori, musica, boato e rivalità.]",
+      "curiosity": "[Curiosità su cori storici, musica d'ingresso o riti del tifo.]",
+      "image": "",
+      "imageNote": "Foto panoramica ad alto contrasto del palazzetto in festa",
+      "video": "",
+      "videoNote": "Clip ambientale: boato e ingresso in campo"
+    }
+  ],
+  "trailerHint": "Cosa notare nel trailer finale: il crescendo sonoro, il rapporto tra spalti e azione, l'energia collettiva sui momenti salienti.",
+  "finalTrailer": ""
+}
